@@ -6,6 +6,8 @@ A lightweight encoder-decoder transformer for bi-directional translation between
 
 Early prototype. The data pipeline, tokenisers, model, training loop and evaluation script are implemented. The repository does **not** include trained weights or benchmark results (`checkpoints/` is gitignored), so it makes no accuracy claim. Only the tokenisers have automated tests (7 pass; they do not exercise the model or training).
 
+For transparency: the only checkpoint produced so far (local, epoch 3 of a short run, validation loss 4.73) was evaluated on 29 November 2026 with `evaluate/metrics.py` on 200 held-out test pairs (SMILES to IUPAC, greedy decoding). It reproduced 0 of 200 names exactly and its outputs degenerate into repeated characters, so the prototype has no validated translation accuracy. Full training and evaluation are pending.
+
 ## Architecture
 
 - **Model**: Encoder-decoder transformer (PyTorch `nn.Transformer`)
