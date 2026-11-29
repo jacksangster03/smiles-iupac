@@ -101,4 +101,7 @@ smiles-iupac/
 
 ## Licence
 
-MIT
+The source code in this repository is released under the [MIT License](LICENSE).
+
+- The SMILES tokeniser regex follows the pattern published by Schwaller et al. (2018), [doi:10.1039/C8SC02339E](https://doi.org/10.1039/C8SC02339E); please cite that work if you use the tokeniser.
+- PubChem data is not included. `data/download.py` fetches it from NCBI, and its use is subject to [PubChem's data policies](https://www.ncbi.nlm.nih.gov/home/about/policies/).
